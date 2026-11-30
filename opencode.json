@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // 项目默认模型：日常生成/改代码用 flash，需要更强推理时临时切 deepseek/deepseek-v4-pro
+  "model": "deepseek/deepseek-flash",
+  // 危险操作先询问，其余沿用 OpenCode 默认策略
+  "permissions": [
+    { "action": "shell", "resource": "git push *", "effect": "ask" },
+    { "action": "shell", "resource": "git commit *", "effect": "ask" },
+    { "action": "shell", "resource": "git reset --hard *", "effect": "ask" },
+    { "action": "shell", "resource": "git clean *", "effect": "ask" },
+    { "action": "shell", "resource": "*rm -rf*", "effect": "ask" }
+  ]
+}
