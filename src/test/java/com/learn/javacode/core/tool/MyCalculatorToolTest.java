@@ -11,7 +11,7 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * MyCalculatorTool 的单元测试，覆盖正常运算和各种非法表达式。
+ * MyCalculatorTool.java 的单元测试，覆盖正常运算和各种非法表达式。
  */
 class MyCalculatorToolTest {
 
